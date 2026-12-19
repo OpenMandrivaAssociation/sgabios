@@ -1,6 +1,6 @@
 Name:           sgabios
 Version:        0
-Release:        0.svn.20110622
+Release:        0.svn.20110622.1
 Summary:        Open-source serial graphics BIOS option rom
 
 Group:          Emulators
